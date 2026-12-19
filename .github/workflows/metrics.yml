@@ -14,7 +14,10 @@ jobs:
     steps:
       # Acheivement and reaction plugins are currently broken
       # - uses: lowlighter/metrics@latest
-      - uses: dkhokhlov/metrics@master
+      # Pinned to a commit, not @master: this step receives METRICS_TOKEN, and
+      # whoever controls this fork could otherwise change the code it runs at
+      # any time. Update the SHA on purpose after reviewing the fork's changes.
+      - uses: dkhokhlov/metrics@ca58c6bb513e4a04afca0ad2e46b943b543f74cc # master on 2026-12-19
         with:
           filename: assets/metrics.svg
           token: ${{ secrets.METRICS_TOKEN }}
