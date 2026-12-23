@@ -12,7 +12,9 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: anmol098/waka-readme-stats@v5
+      # Pinned to the commit v5 pointed at on 2026-12-19: this step receives
+      # GH_TOKEN and WAKATIME_API_KEY, so a moved tag shouldn't change its code.
+      - uses: anmol098/waka-readme-stats@c6070c14861e6d8b553742b1f9e1ed9e7b53938a # v5
         id: waka
         continue-on-error: true
         with:
