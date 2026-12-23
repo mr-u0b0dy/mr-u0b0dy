@@ -87,8 +87,3 @@ jobs:
           # Status of issues/PRs you opened anywhere on GitHub
           plugin_followup: yes
           plugin_followup_sections: user
-
-          # Featured upstream projects
-          plugin_repositories: yes
-          plugin_repositories_featured: AstroNvim/astrocommunity, rockerBOO/awesome-neovim, we-promise/sure
-          plugin_repositories_order: featured
