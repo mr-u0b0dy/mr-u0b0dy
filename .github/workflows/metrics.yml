@@ -64,7 +64,9 @@ jobs:
           plugin_topics_mode: mastered
           plugin_topics_limit: 12
 
-      # Open-source contributions and recent work (replaces OSS Insight)
+      # Open-source contributions (replaces OSS Insight). plugin_activity is left
+      # out: it crashes on PullRequestEvent payloads, which GitHub's events API
+      # no longer fills with the PR author.
       - uses: dkhokhlov/metrics@ca58c6bb513e4a04afca0ad2e46b943b543f74cc # master on 2026-12-19
         with:
           filename: assets/metrics-oss.svg
@@ -81,10 +83,3 @@ jobs:
           plugin_notable_types: commit, pull_request, issue
           plugin_notable_self: no
 
-          # Recent public activity
-          plugin_activity: yes
-          plugin_activity_limit: 8
-          plugin_activity_days: 28
-          plugin_activity_visibility: public
-          plugin_activity_timestamps: yes
-          plugin_activity_filter: all
