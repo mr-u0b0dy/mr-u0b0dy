@@ -1,0 +1,23 @@
+name: Recent Activity
+on:
+  schedule:
+    # Every 6 hours
+    - cron: "15 */6 * * *"
+  workflow_dispatch:
+
+jobs:
+  update-readme:
+    name: Update README with recent GitHub activity
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      # Pinned to the commit v0.5.0 points at, like the other third-party actions here.
+      - uses: jamesgeorge007/github-activity-readme@4aefbfa1c222d70537dc6a02f0519266aab2b1ea # v0.5.0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          GH_USERNAME: mr-u0b0dy
+          MAX_LINES: 8
+          COMMIT_MSG: "Update README recent activity - [Skip GitHub Action]"

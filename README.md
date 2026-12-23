@@ -55,6 +55,11 @@ I enjoy building practical systems at the intersection of hardware and software.
   <a href="https://github.com/lowlighter/metrics"><img alt="Open source contributions" src="assets/metrics-oss.svg" width="500" /></a>
 </p>
 
+#### Recent Activity
+
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
+
 ---
 
 ### Trophies
