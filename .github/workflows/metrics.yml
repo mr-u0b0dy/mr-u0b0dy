@@ -64,3 +64,27 @@ jobs:
           plugin_topics_mode: mastered
           plugin_topics_limit: 12
 
+      # Open-source contributions and recent work (replaces OSS Insight)
+      - uses: dkhokhlov/metrics@ca58c6bb513e4a04afca0ad2e46b943b543f74cc # master on 2026-12-19
+        with:
+          filename: assets/metrics-oss.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: mr-u0b0dy
+          template: classic
+          base: ""
+          config_timezone: Asia/Calcutta
+
+          # Repos and organisations contributed to
+          plugin_notable: yes
+          plugin_notable_from: all
+          plugin_notable_repositories: yes
+          plugin_notable_types: commit, pull_request, issue
+          plugin_notable_self: no
+
+          # Recent public activity
+          plugin_activity: yes
+          plugin_activity_limit: 8
+          plugin_activity_days: 28
+          plugin_activity_visibility: public
+          plugin_activity_timestamps: yes
+          plugin_activity_filter: all

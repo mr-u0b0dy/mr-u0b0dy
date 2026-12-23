@@ -36,7 +36,7 @@ I enjoy building practical systems at the intersection of hardware and software.
 </p>
 
 <p align="center">
-  <a href="https://github.com/Ashutosh00710/github-readme-activity-graph"><img alt="Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=mr-u0b0dy&theme=tokyo-night&custom_title=Contribution%20Graph%20in%20the%20last%2031%20days&hide_border=true&area=true" width="700" /></a>
+  <a href="https://github.com/Ashutosh00710/github-readme-activity-graph"><img alt="Activity Graph" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=mr-u0b0dy&theme=tokyo-night&custom_title=Contribution%20Graph%20in%20the%20last%2031%20days&hide_border=true&area=true" width="700" /></a>
 </p>
 
 ---
@@ -49,27 +49,11 @@ I enjoy building practical systems at the intersection of hardware and software.
 
 ---
 
-### OSS Insight
+### Open Source
 
 <p align="center">
-  <a href="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats?user_id=63730630" target="_blank">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=63730630&image_size=auto&color_scheme=dark" width="700" height="auto">
-      <img alt="Dashboard stats of @mr-u0b0dy" src="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=63730630&image_size=auto&color_scheme=light" width="700" height="auto">
-    </picture>
-  </a>
+  <a href="https://github.com/lowlighter/metrics"><img alt="Open source contributions and recent activity" src="assets/metrics-oss.svg" width="500" /></a>
 </p>
-
-<p align="center">
-  <a href="https://next.ossinsight.io/widgets/official/compose-currently-working-on?user_id=63730630&activity_type=all" target="_blank">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://next.ossinsight.io/widgets/official/compose-currently-working-on/thumbnail.png?user_id=63730630&activity_type=all&image_size=auto&color_scheme=dark" width="700" height="auto">
-      <img alt="@mr-u0b0dy's Recent Work - Last 28 days" src="https://next.ossinsight.io/widgets/official/compose-currently-working-on/thumbnail.png?user_id=63730630&activity_type=all&image_size=auto&color_scheme=light" width="700" height="auto">
-    </picture>
-  </a>
-</p>
-
-<!-- Made with [OSS Insight](https://ossinsight.io/) -->
 
 ---
 
@@ -89,61 +73,6 @@ I enjoy building practical systems at the intersection of hardware and software.
   <p align="center">
     <a href="https://github.com/lowlighter/metrics"><img alt="Metrics" src="https://github.com/mr-u0b0dy/mr-u0b0dy/blob/main/assets/metrics.svg" width="500" /></a>
   </p>
-</details>
-
----
-
-### Wakatime Analysis
-
-<details>
-  <summary>Coding Stats (click to expand)</summary>
-
-<!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-14%20hrs%2058%20mins-blue?style=flat)
-
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-1.48%20million%20lines%20of%20code-blue?style=flat)
-
-**🐱 My GitHub Data** 
-
-> 📦 156.0 kB Used in GitHub's Storage 
- > 
-> 🏆 307 Contributions in the Year 2026
- > 
-> 💼 Opted to Hire
- > 
-> 📜 17 Public Repositories 
- > 
-> 🔑 11 Private Repositories 
- > 
-📊 **This Week I Spent My Time On** 
-
-```text
-🕑︎ Time Zone: Asia/Kolkata
-
-💬 Programming Languages: 
-Other                    33 mins             ████████████████░░░░░░░░░   64.47 % 
-Markdown                 12 mins             ██████░░░░░░░░░░░░░░░░░░░   23.67 % 
-JSON                     6 mins              ███░░░░░░░░░░░░░░░░░░░░░░   11.85 % 
-
-🔥 Editors: 
-VS Code                  51 mins             █████████████████████████   100.00 % 
-```
-
-**I Mostly Code in Python** 
-
-```text
-Python                   8 repos             █████████░░░░░░░░░░░░░░░░   34.78 % 
-C                        2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   08.70 % 
-Lua                      2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   08.70 % 
-Rust                     1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   04.35 % 
-Vue                      1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   04.35 % 
-```
-
-
-
-
- Last Updated on 30/03/2026 03:49:34 UTC
-<!--END_SECTION:waka-->
 </details>
 
 ---
