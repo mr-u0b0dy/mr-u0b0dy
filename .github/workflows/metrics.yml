@@ -14,10 +14,11 @@ jobs:
     steps:
       # Acheivement and reaction plugins are currently broken
       # - uses: lowlighter/metrics@latest
-      # Pinned to a commit, not @master: this step receives METRICS_TOKEN, and
-      # whoever controls this fork could otherwise change the code it runs at
-      # any time. Update the SHA on purpose after reviewing the fork's changes.
-      - uses: dkhokhlov/metrics@ca58c6bb513e4a04afca0ad2e46b943b543f74cc # master on 2026-12-19
+      # mr-u0b0dy/metrics: own fork of dkhokhlov/metrics (itself a fork of
+      # lowlighter/metrics) with a fix for the notable plugin's in-depth mode.
+      # Pinned to a commit, not @master: this step receives METRICS_TOKEN.
+      # Update the SHA on purpose after reviewing changes.
+      - uses: mr-u0b0dy/metrics@bc60e409d7a5e0197501f7034cf863710f8c8454 # master on 2026-12-23
         with:
           filename: assets/metrics.svg
           token: ${{ secrets.METRICS_TOKEN }}
@@ -67,7 +68,7 @@ jobs:
       # Open-source contributions (replaces OSS Insight). plugin_activity is left
       # out: it crashes on PullRequestEvent payloads, which GitHub's events API
       # no longer fills with the PR author.
-      - uses: dkhokhlov/metrics@ca58c6bb513e4a04afca0ad2e46b943b543f74cc # master on 2026-12-19
+      - uses: mr-u0b0dy/metrics@bc60e409d7a5e0197501f7034cf863710f8c8454 # master on 2026-12-23
         with:
           filename: assets/metrics-oss.svg
           token: ${{ secrets.METRICS_TOKEN }}
